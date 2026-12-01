@@ -1,0 +1,6 @@
+{
+  "name": "El Mexicanote",
+  "description": "Sitio web oficial del restaurante El Mexicanote: menú digital interactivo, reserva de mesas y pedidos para llevar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
